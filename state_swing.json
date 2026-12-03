@@ -18,30 +18,48 @@
       "bias": "bullish",
       "fetched_at": "2026-12-03T11:30:28.869863+00:00"
     },
-    "setup": null,
+    "setup": {
+      "bos_level": 3676.87613,
+      "pullback_zone": 3636.66547,
+      "bos_time": "2026-12-03 02:00:00",
+      "confirmed": false,
+      "is_choch": true,
+      "displacement_hit": true,
+      "zones": [
+        {
+          "high": 3650.84342,
+          "low": 3638.87777,
+          "type": "order_block"
+        }
+      ],
+      "liquidity_ok": false,
+      "sr_ok": true
+    },
     "bias": "bullish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
-      "zones": [],
-      "liquidity_ok": true,
+      "bos": [
+        3676.87613,
+        3636.66547,
+        139
+      ],
+      "bos_time": "2026-12-03 02:00:00",
+      "zones": [
+        {
+          "high": 3650.84342,
+          "low": 3638.87777,
+          "type": "order_block"
+        }
+      ],
+      "liquidity_ok": false,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 22.414419745316135,
+      "displacement_hit": true,
+      "atr": 23.225984697417424,
       "structure_seq": "Higher Highs, Higher Lows",
       "liquidity_zone": 3677.5072466666666,
       "bias_at_fetch": "bullish",
-      "fetched_at": "2026-12-03T11:30:28.869863+00:00"
+      "fetched_at": "2026-12-03T12:25:28.676626+00:00"
     },
     "order_blocks": [
-      {
-        "top": 4037.64914,
-        "bot": 4030.14549,
-        "type": "order_block",
-        "direction": "bullish",
-        "active": false,
-        "is_choch": true
-      },
       {
         "top": 4043.2479,
         "bot": 4036.62964,
@@ -63,7 +81,7 @@
         "bot": 3627.65726,
         "type": "order_block",
         "direction": "bearish",
-        "active": true,
+        "active": false,
         "is_choch": true
       },
       {
@@ -71,7 +89,7 @@
         "bot": 3655.63882,
         "type": "order_block",
         "direction": "bearish",
-        "active": true,
+        "active": false,
         "is_choch": true
       },
       {
@@ -79,13 +97,21 @@
         "bot": 3652.31366,
         "type": "order_block",
         "direction": "bearish",
+        "active": false,
+        "is_choch": true
+      },
+      {
+        "top": 3650.84342,
+        "bot": 3638.87777,
+        "type": "order_block",
+        "direction": "bullish",
         "active": true,
         "is_choch": true
       }
     ],
     "last_market_update": {
-      "bias": "bearish",
-      "bos_level": 3594.98471
+      "bias": "bullish",
+      "bos_level": 3676.87613
     },
     "breaker_blocks": [
       {
@@ -113,37 +139,59 @@
         "is_choch": false
       },
       {
-        "top": 3557.70599,
-        "bot": 3542.2432,
+        "top": 3653.10148,
+        "bot": 3627.65726,
         "type": "breaker_block",
         "direction": "bullish",
         "active": true,
         "is_choch": false
       },
       {
-        "top": 3575.64561,
-        "bot": 3546.35081,
+        "top": 3677.28175,
+        "bot": 3655.63882,
         "type": "breaker_block",
         "direction": "bullish",
         "active": true,
         "is_choch": false
       },
       {
-        "top": 3557.83257,
-        "bot": 3537.9223,
+        "top": 3669.85944,
+        "bot": 3652.31366,
         "type": "breaker_block",
         "direction": "bullish",
         "active": true,
         "is_choch": false
       }
     ],
-    "mitigation_blocks": [],
-    "pending_choch": {
-      "at": "2026-12-03T11:30:28.869863+00:00"
-    }
+    "mitigation_blocks": [
+      {
+        "top": 3653.10148,
+        "bot": 3627.65726,
+        "type": "mitigation_block",
+        "direction": "bearish",
+        "active": true,
+        "is_choch": false
+      },
+      {
+        "top": 3677.28175,
+        "bot": 3655.63882,
+        "type": "mitigation_block",
+        "direction": "bearish",
+        "active": true,
+        "is_choch": false
+      },
+      {
+        "top": 3669.85944,
+        "bot": 3652.31366,
+        "type": "mitigation_block",
+        "direction": "bearish",
+        "active": true,
+        "is_choch": false
+      }
+    ]
   },
   "_api_usage": {
     "date": "2026-12-03",
-    "count": 4
+    "count": 6
   }
 }
