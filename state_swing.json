@@ -37,27 +37,17 @@
     },
     "bias": "bullish",
     "structure_cache": {
-      "bos": [
-        3676.87613,
-        3636.66547,
-        137
-      ],
-      "bos_time": "2026-12-03 02:00:00",
-      "zones": [
-        {
-          "high": 3650.84342,
-          "low": 3638.87777,
-          "type": "order_block"
-        }
-      ],
-      "liquidity_ok": false,
+      "bos": null,
+      "bos_time": null,
+      "zones": [],
+      "liquidity_ok": true,
       "sr_ok": true,
-      "displacement_hit": true,
-      "atr": 24.84290999389094,
+      "displacement_hit": false,
+      "atr": 24.27653991027728,
       "structure_seq": "Higher Highs, Higher Lows",
       "liquidity_zone": 3677.5072466666666,
       "bias_at_fetch": "bullish",
-      "fetched_at": "2026-12-03T15:00:35.517516+00:00"
+      "fetched_at": "2026-12-03T15:55:25.101734+00:00"
     },
     "order_blocks": [
       {
@@ -192,6 +182,6 @@
   },
   "_api_usage": {
     "date": "2026-12-03",
-    "count": 51
+    "count": 53
   }
 }
