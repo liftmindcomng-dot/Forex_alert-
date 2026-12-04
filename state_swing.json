@@ -141,7 +141,7 @@
         "bot": 3655.63882,
         "type": "breaker_block",
         "direction": "bullish",
-        "active": true,
+        "active": false,
         "is_choch": false
       },
       {
@@ -149,7 +149,7 @@
         "bot": 3652.31366,
         "type": "breaker_block",
         "direction": "bullish",
-        "active": true,
+        "active": false,
         "is_choch": false
       }
     ],
@@ -182,6 +182,6 @@
   },
   "_api_usage": {
     "date": "2026-12-04",
-    "count": 76
+    "count": 77
   }
 }
