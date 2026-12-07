@@ -16,35 +16,39 @@
   "XAU/USD": {
     "trend_cache": {
       "bias": "bearish",
-      "fetched_at": "2026-12-07T01:50:28.222565+00:00"
+      "fetched_at": "2026-12-07T05:45:26.654972+00:00"
     },
     "setup": {
-      "bos_level": 3766.44129,
-      "pullback_zone": 3823.64704,
-      "bos_time": "2026-12-07 02:45:00",
+      "bos_level": 3762.65192,
+      "pullback_zone": 3782.60365,
+      "bos_time": "2026-12-07 04:15:00",
       "confirmed": true,
       "is_choch": false,
-      "displacement_hit": false,
+      "displacement_hit": true,
       "delivery": "chart",
-      "last_entry_bar_time": "2026-12-07 03:55:00",
-      "duration_class": "day",
-      "condition_label": "BOS+RETEST",
-      "confirmed_at": "2026-12-07T04:00:45.216645+00:00",
+      "last_entry_bar_time": "2026-12-07 05:40:00",
+      "duration_class": "day_swing",
+      "condition_label": "BOS+DISP+PULLBACK",
+      "confirmed_at": "2026-12-07T05:45:52.806103+00:00",
       "notified": false
     },
     "bias": "bearish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
+      "bos": [
+        3762.65192,
+        3782.60365,
+        144
+      ],
+      "bos_time": "2026-12-07 04:15:00",
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 9.010790341729665,
+      "displacement_hit": true,
+      "atr": 9.172748883415775,
       "structure_seq": "Lower Highs, Lower Lows",
-      "liquidity_zone": 3790.3668380952377,
+      "liquidity_zone": 3790.3657249999997,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-07T05:30:29.781803+00:00"
+      "fetched_at": "2026-12-07T05:45:26.654972+00:00"
     },
     "last_market_update": {
       "bias": "bearish",
@@ -54,6 +58,6 @@
   },
   "_api_usage": {
     "date": "2026-12-07",
-    "count": 26
+    "count": 29
   }
 }
