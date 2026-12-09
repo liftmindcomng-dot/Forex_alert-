@@ -19,41 +19,45 @@
       "fetched_at": "2026-12-09T00:15:34.123738+00:00"
     },
     "setup": {
-      "bos_level": 3761.91521,
-      "pullback_zone": 3754.83927,
-      "bos_time": "2026-12-08 23:00:00",
+      "bos_level": 3772.16145,
+      "pullback_zone": 3751.21915,
+      "bos_time": "2026-12-09 00:45:00",
       "confirmed": true,
       "is_choch": false,
-      "displacement_hit": true,
+      "displacement_hit": false,
       "delivery": "chart",
-      "last_entry_bar_time": "2026-12-09 01:20:00",
-      "duration_class": "day_swing",
-      "condition_label": "BOS+DISP+RETEST",
-      "confirmed_at": "2026-12-09T01:25:46.091131+00:00",
+      "last_entry_bar_time": "2026-12-09 03:50:00",
+      "duration_class": "day",
+      "condition_label": "BOS+RETEST",
+      "confirmed_at": "2026-12-09T03:55:45.903175+00:00",
       "notified": false
     },
     "bias": "bullish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
+      "bos": [
+        3772.16145,
+        3751.21915,
+        137
+      ],
+      "bos_time": "2026-12-09 00:45:00",
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 10.448153166929592,
+      "atr": 10.186228655966593,
       "structure_seq": "Higher Highs, Higher Lows",
       "liquidity_zone": 3771.588715,
       "bias_at_fetch": "bullish",
-      "fetched_at": "2026-12-09T03:40:27.426760+00:00"
+      "fetched_at": "2026-12-09T03:55:25.734951+00:00"
     },
     "last_market_update": {
       "bias": "bullish",
-      "bos_level": 3761.91521
+      "bos_level": 3772.16145
     },
     "mitigation_blocks": []
   },
   "_api_usage": {
     "date": "2026-12-09",
-    "count": 29
+    "count": 31
   }
 }
