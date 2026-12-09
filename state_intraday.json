@@ -34,21 +34,17 @@
     },
     "bias": "bullish",
     "structure_cache": {
-      "bos": [
-        3784.43839,
-        3757.13856,
-        146
-      ],
-      "bos_time": "2026-12-09 09:15:00",
+      "bos": null,
+      "bos_time": null,
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 8.19658257460264,
+      "atr": 8.06451148740547,
       "structure_seq": "Higher Highs, Higher Lows",
       "liquidity_zone": 3784.7661233333333,
       "bias_at_fetch": "bullish",
-      "fetched_at": "2026-12-09T10:10:24.374922+00:00"
+      "fetched_at": "2026-12-09T10:25:28.095049+00:00"
     },
     "last_market_update": {
       "bias": "bullish",
@@ -58,6 +54,6 @@
   },
   "_api_usage": {
     "date": "2026-12-09",
-    "count": 64
+    "count": 65
   }
 }
