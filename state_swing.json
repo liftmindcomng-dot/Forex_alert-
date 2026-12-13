@@ -16,54 +16,36 @@
   "XAU/USD": {
     "trend_cache": {
       "bias": "bearish",
-      "fetched_at": "2026-12-11T18:10:29.207870+00:00"
+      "fetched_at": "2026-12-13T22:00:30.936913+00:00"
     },
     "setup": {
-      "bos_level": 3756.06297,
-      "pullback_zone": 3802.71514,
-      "bos_time": "2026-12-10 08:00:00",
-      "confirmed": true,
-      "is_choch": true,
+      "bos_level": 3729.64235,
+      "pullback_zone": 3729.67328,
+      "bos_time": "2026-12-13 14:00:00",
+      "confirmed": false,
+      "is_choch": false,
       "displacement_hit": true,
-      "zones": [
-        {
-          "high": 3802.06947,
-          "low": 3773.98583,
-          "type": "order_block"
-        },
-        {
-          "high": 3835.31962,
-          "low": 3832.48081,
-          "type": "order_block"
-        },
-        {
-          "high": 3850.01048,
-          "low": 3737.84331,
-          "type": "order_block"
-        }
-      ],
+      "zones": [],
       "liquidity_ok": false,
-      "sr_ok": true,
-      "delivery": "chart",
-      "last_entry_bar_time": "2026-12-11 12:00:00",
-      "duration_class": "day_swing",
-      "condition_label": "OB+CHoCH+DISP",
-      "confirmed_at": "2026-12-11T12:05:41.721453+00:00",
-      "notified": false
+      "sr_ok": true
     },
     "bias": "bearish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
+      "bos": [
+        3729.64235,
+        3729.67328,
+        142
+      ],
+      "bos_time": "2026-12-13 14:00:00",
       "zones": [],
-      "liquidity_ok": true,
+      "liquidity_ok": false,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 18.952217725823996,
+      "displacement_hit": true,
+      "atr": 0.9976652064411597,
       "structure_seq": "a contracting range (Lower Highs, Higher Lows)",
-      "liquidity_zone": 3754.658483333333,
+      "liquidity_zone": 3728.88491,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-11T21:45:28.599542+00:00"
+      "fetched_at": "2026-12-13T22:00:30.936913+00:00"
     },
     "order_blocks": [
       {
@@ -117,7 +99,7 @@
     ],
     "last_market_update": {
       "bias": "bearish",
-      "bos_level": 3756.06297
+      "bos_level": 3729.64235
     },
     "breaker_blocks": [
       {
@@ -172,7 +154,7 @@
     "mitigation_blocks": []
   },
   "_api_usage": {
-    "date": "2026-12-11",
-    "count": 159
+    "date": "2026-12-13",
+    "count": 3
   }
 }
