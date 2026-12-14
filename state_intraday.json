@@ -18,29 +18,46 @@
       "bias": "bearish",
       "fetched_at": "2026-12-14T21:15:33.371516+00:00"
     },
-    "setup": null,
+    "setup": {
+      "bos_level": 3659.11669,
+      "pullback_zone": 3668.51315,
+      "bos_time": "2026-12-14 21:00:00",
+      "confirmed": true,
+      "is_choch": false,
+      "displacement_hit": true,
+      "delivery": "chart",
+      "last_entry_bar_time": "2026-12-14 23:40:00",
+      "duration_class": "day_swing",
+      "condition_label": "BOS+DISP+RETEST",
+      "confirmed_at": "2026-12-14T23:45:45.503922+00:00",
+      "notified": false
+    },
     "bias": "bearish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
+      "bos": [
+        3659.11669,
+        3668.51315,
+        139
+      ],
+      "bos_time": "2026-12-14 21:00:00",
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 4.970995853574086,
+      "displacement_hit": true,
+      "atr": 4.995926857623094,
       "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
       "liquidity_zone": 3703.57388,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-14T23:30:28.787459+00:00"
+      "fetched_at": "2026-12-14T23:45:26.187438+00:00"
     },
     "last_market_update": {
       "bias": "bearish",
-      "bos_level": 3704.52745
+      "bos_level": 3659.11669
     },
     "mitigation_blocks": []
   },
   "_api_usage": {
     "date": "2026-12-14",
-    "count": 65
+    "count": 67
   }
 }
