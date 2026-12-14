@@ -31,21 +31,17 @@
     },
     "bias": "bearish",
     "structure_cache": {
-      "bos": [
-        3727.93043,
-        3729.67328,
-        145
-      ],
-      "bos_time": "2026-12-13 22:00:00",
+      "bos": null,
+      "bos_time": null,
       "zones": [],
-      "liquidity_ok": false,
+      "liquidity_ok": true,
       "sr_ok": true,
-      "displacement_hit": true,
-      "atr": 6.118390959527951,
+      "displacement_hit": false,
+      "atr": 6.138249518554107,
       "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
       "liquidity_zone": 3728.913723333333,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-14T02:25:25.231797+00:00"
+      "fetched_at": "2026-12-14T03:15:26.246057+00:00"
     },
     "order_blocks": [
       {
@@ -155,6 +151,6 @@
   },
   "_api_usage": {
     "date": "2026-12-14",
-    "count": 25
+    "count": 27
   }
 }
