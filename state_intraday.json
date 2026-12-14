@@ -15,23 +15,10 @@
   },
   "XAU/USD": {
     "trend_cache": {
-      "bias": "bearish",
-      "fetched_at": "2026-12-14T05:50:24.234317+00:00"
+      "bias": null,
+      "fetched_at": "2026-12-14T09:40:27.749747+00:00"
     },
-    "setup": {
-      "bos_level": 3704.52745,
-      "pullback_zone": 3714.71025,
-      "bos_time": "2026-12-14 06:45:00",
-      "confirmed": true,
-      "is_choch": false,
-      "displacement_hit": false,
-      "delivery": "chart",
-      "last_entry_bar_time": "2026-12-14 08:05:00",
-      "duration_class": "day",
-      "condition_label": "BOS+RETEST",
-      "confirmed_at": "2026-12-14T08:10:37.666029+00:00",
-      "notified": false
-    },
+    "setup": null,
     "bias": "bearish",
     "structure_cache": {
       "bos": null,
@@ -54,6 +41,6 @@
   },
   "_api_usage": {
     "date": "2026-12-14",
-    "count": 51
+    "count": 52
   }
 }
