@@ -18,32 +18,40 @@
       "bias": "bullish",
       "fetched_at": "2026-12-16T16:00:36.750536+00:00"
     },
-    "setup": null,
+    "setup": {
+      "bos_level": 3629.50058,
+      "pullback_zone": 3613.8918,
+      "bos_time": "2026-12-16 17:45:00",
+      "confirmed": false,
+      "is_choch": true,
+      "displacement_hit": true
+    },
     "bias": "bullish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
+      "bos": [
+        3629.50058,
+        3613.8918,
+        145
+      ],
+      "bos_time": "2026-12-16 17:45:00",
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 8.509446055855046,
+      "displacement_hit": true,
+      "atr": 8.743340814842513,
       "structure_seq": "Higher Highs, Higher Lows",
       "liquidity_zone": 3629.87538,
       "bias_at_fetch": "bullish",
-      "fetched_at": "2026-12-16T18:45:28.906635+00:00"
+      "fetched_at": "2026-12-16T19:00:36.254943+00:00"
     },
     "last_market_update": {
-      "bias": "bearish",
-      "bos_level": 3659.11669
+      "bias": "bullish",
+      "bos_level": 3629.50058
     },
-    "mitigation_blocks": [],
-    "pending_choch": {
-      "at": "2026-12-16T00:30:33.646566+00:00"
-    }
+    "mitigation_blocks": []
   },
   "_api_usage": {
     "date": "2026-12-16",
-    "count": 79
+    "count": 81
   }
 }
