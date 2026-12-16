@@ -15,11 +15,11 @@
   },
   "XAU/USD": {
     "trend_cache": {
-      "bias": null,
-      "fetched_at": "2026-12-15T20:25:33.502288+00:00"
+      "bias": "bullish",
+      "fetched_at": "2026-12-16T00:15:35.124004+00:00"
     },
     "setup": null,
-    "bias": "bearish",
+    "bias": "bullish",
     "structure_cache": {
       "bos": null,
       "bos_time": null,
@@ -27,11 +27,11 @@
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 12.869478540510075,
+      "atr": 14.029211023516407,
       "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
-      "liquidity_zone": 3728.1012779999996,
-      "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-15T00:45:28.596610+00:00"
+      "liquidity_zone": 3712.03529,
+      "bias_at_fetch": "bullish",
+      "fetched_at": "2026-12-16T00:15:35.124004+00:00"
     },
     "order_blocks": [
       {
@@ -137,10 +137,13 @@
         "is_choch": false
       }
     ],
-    "mitigation_blocks": []
+    "mitigation_blocks": [],
+    "pending_choch": {
+      "at": "2026-12-16T00:15:35.124004+00:00"
+    }
   },
   "_api_usage": {
-    "date": "2026-12-15",
-    "count": 7
+    "date": "2026-12-16",
+    "count": 2
   }
 }
