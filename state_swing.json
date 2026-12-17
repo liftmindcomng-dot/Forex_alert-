@@ -137,10 +137,7 @@
         "is_choch": false
       }
     ],
-    "mitigation_blocks": [],
-    "pending_choch": {
-      "at": "2026-12-16T00:15:35.124004+00:00"
-    }
+    "mitigation_blocks": []
   },
   "_api_usage": {
     "date": "2026-12-17",
