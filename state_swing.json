@@ -16,7 +16,7 @@
   "XAU/USD": {
     "trend_cache": {
       "bias": "bearish",
-      "fetched_at": "2026-12-21T01:50:47.397747+00:00"
+      "fetched_at": "2026-12-21T05:45:41.667353+00:00"
     },
     "setup": null,
     "bias": "bearish",
@@ -27,11 +27,11 @@
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 7.671284027992875,
+      "atr": 8.222587835715872,
       "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
-      "liquidity_zone": 3653.0691033333333,
+      "liquidity_zone": 3643.6751750000003,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-21T04:55:27.282233+00:00"
+      "fetched_at": "2026-12-21T05:45:41.667353+00:00"
     },
     "order_blocks": [
       {
@@ -144,6 +144,6 @@
   },
   "_api_usage": {
     "date": "2026-12-21",
-    "count": 7
+    "count": 9
   }
 }
