@@ -53,11 +53,11 @@
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 9.413698932905065,
+      "atr": 8.962710876520756,
       "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
-      "liquidity_zone": 3614.4797,
+      "liquidity_zone": 3613.7180566666666,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-21T21:30:36.745796+00:00"
+      "fetched_at": "2026-12-21T22:20:45.129757+00:00"
     },
     "order_blocks": [
       {
@@ -176,6 +176,6 @@
   },
   "_api_usage": {
     "date": "2026-12-21",
-    "count": 135
+    "count": 137
   }
 }
