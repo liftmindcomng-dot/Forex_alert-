@@ -18,20 +18,66 @@
       "bias": "bearish",
       "fetched_at": "2026-12-21T13:30:32.730963+00:00"
     },
-    "setup": null,
+    "setup": {
+      "bos_level": 3640.86507,
+      "pullback_zone": 3687.85957,
+      "bos_time": "2026-12-21 08:00:00",
+      "confirmed": false,
+      "is_choch": true,
+      "displacement_hit": true,
+      "zones": [
+        {
+          "high": 3670.13259,
+          "low": 3652.4684,
+          "type": "order_block"
+        },
+        {
+          "high": 3657.70447,
+          "low": 3643.69941,
+          "type": "order_block"
+        },
+        {
+          "high": 3687.85957,
+          "low": 3667.84038,
+          "type": "order_block"
+        }
+      ],
+      "liquidity_ok": true,
+      "sr_ok": true
+    },
     "bias": "bearish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
-      "zones": [],
+      "bos": [
+        3640.86507,
+        3687.85957,
+        144
+      ],
+      "bos_time": "2026-12-21 08:00:00",
+      "zones": [
+        {
+          "high": 3670.13259,
+          "low": 3652.4684,
+          "type": "order_block"
+        },
+        {
+          "high": 3657.70447,
+          "low": 3643.69941,
+          "type": "order_block"
+        },
+        {
+          "high": 3687.85957,
+          "low": 3667.84038,
+          "type": "order_block"
+        }
+      ],
       "liquidity_ok": true,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 8.519505721093413,
+      "displacement_hit": true,
+      "atr": 8.922961003301108,
       "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
       "liquidity_zone": 3643.6751750000003,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-21T12:45:31.515496+00:00"
+      "fetched_at": "2026-12-21T13:35:44.040835+00:00"
     },
     "order_blocks": [
       {
@@ -55,47 +101,39 @@
         "bot": 3638.87777,
         "type": "order_block",
         "direction": "bullish",
+        "active": false,
+        "is_choch": true
+      },
+      {
+        "top": 3670.13259,
+        "bot": 3652.4684,
+        "type": "order_block",
+        "direction": "bearish",
         "active": true,
         "is_choch": true
       },
       {
-        "top": 3722.01764,
-        "bot": 3703.04836,
+        "top": 3657.70447,
+        "bot": 3643.69941,
         "type": "order_block",
         "direction": "bearish",
         "active": true,
-        "is_choch": false
+        "is_choch": true
       },
       {
-        "top": 3740.83495,
-        "bot": 3728.14376,
+        "top": 3687.85957,
+        "bot": 3667.84038,
         "type": "order_block",
         "direction": "bearish",
         "active": true,
-        "is_choch": false
-      },
-      {
-        "top": 3731.56944,
-        "bot": 3727.93043,
-        "type": "order_block",
-        "direction": "bearish",
-        "active": true,
-        "is_choch": false
+        "is_choch": true
       }
     ],
     "last_market_update": {
       "bias": "bearish",
-      "bos_level": 3700.46718
+      "bos_level": 3640.86507
     },
     "breaker_blocks": [
-      {
-        "top": 4037.64914,
-        "bot": 4030.14549,
-        "type": "breaker_block",
-        "direction": "bearish",
-        "active": false,
-        "is_choch": false
-      },
       {
         "top": 4043.2479,
         "bot": 4036.62964,
@@ -135,15 +173,29 @@
         "direction": "bullish",
         "active": false,
         "is_choch": false
+      },
+      {
+        "top": 3650.84342,
+        "bot": 3638.87777,
+        "type": "breaker_block",
+        "direction": "bearish",
+        "active": true,
+        "is_choch": false
       }
     ],
-    "mitigation_blocks": [],
-    "pending_choch": {
-      "at": "2026-12-20T22:00:38.403953+00:00"
-    }
+    "mitigation_blocks": [
+      {
+        "top": 3650.84342,
+        "bot": 3638.87777,
+        "type": "mitigation_block",
+        "direction": "bullish",
+        "active": true,
+        "is_choch": false
+      }
+    ]
   },
   "_api_usage": {
     "date": "2026-12-21",
-    "count": 19
+    "count": 21
   }
 }
