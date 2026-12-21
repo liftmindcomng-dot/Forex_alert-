@@ -155,7 +155,7 @@
         "bot": 3627.65726,
         "type": "breaker_block",
         "direction": "bullish",
-        "active": true,
+        "active": false,
         "is_choch": false
       },
       {
@@ -196,6 +196,6 @@
   },
   "_api_usage": {
     "date": "2026-12-21",
-    "count": 23
+    "count": 24
   }
 }
