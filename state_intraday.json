@@ -22,9 +22,15 @@
       "bos_level": 3609.16995,
       "pullback_zone": 3619.25443,
       "bos_time": "2026-12-22 03:00:00",
-      "confirmed": false,
+      "confirmed": true,
       "is_choch": false,
-      "displacement_hit": true
+      "displacement_hit": true,
+      "delivery": "chart",
+      "last_entry_bar_time": "2026-12-22 05:20:00",
+      "duration_class": "day_swing",
+      "condition_label": "BOS+DISP+RETEST",
+      "confirmed_at": "2026-12-22T05:25:42.982686+00:00",
+      "notified": false
     },
     "bias": "bearish",
     "structure_cache": {
@@ -52,6 +58,6 @@
   },
   "_api_usage": {
     "date": "2026-12-22",
-    "count": 43
+    "count": 44
   }
 }
