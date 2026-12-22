@@ -16,44 +16,48 @@
   "XAU/USD": {
     "trend_cache": {
       "bias": "bearish",
-      "fetched_at": "2026-12-22T08:50:49.811589+00:00"
+      "fetched_at": "2026-12-22T12:45:31.838823+00:00"
     },
     "setup": {
-      "bos_level": 3589.63314,
-      "pullback_zone": 3604.00419,
-      "bos_time": "2026-12-22 08:00:00",
+      "bos_level": 3585.36361,
+      "pullback_zone": 3595.18246,
+      "bos_time": "2026-12-22 11:30:00",
       "confirmed": true,
       "is_choch": false,
-      "displacement_hit": false,
+      "displacement_hit": true,
       "delivery": "chart",
-      "last_entry_bar_time": "2026-12-22 09:55:00",
-      "duration_class": "day",
-      "condition_label": "BOS+RETEST",
-      "confirmed_at": "2026-12-22T10:00:56.376106+00:00",
+      "last_entry_bar_time": "2026-12-22 12:40:00",
+      "duration_class": "day_swing",
+      "condition_label": "BOS+DISP+RETEST",
+      "confirmed_at": "2026-12-22T12:45:59.588634+00:00",
       "notified": false
     },
     "bias": "bearish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
+      "bos": [
+        3585.36361,
+        3595.18246,
+        145
+      ],
+      "bos_time": "2026-12-22 11:30:00",
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 6.055412005308805,
-      "structure_seq": "Higher Highs, Higher Lows",
+      "displacement_hit": true,
+      "atr": 6.089256255898939,
+      "structure_seq": "a contracting range (Lower Highs, Higher Lows)",
       "liquidity_zone": 3589.5042949999997,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-22T12:30:49.993918+00:00"
+      "fetched_at": "2026-12-22T12:45:31.838823+00:00"
     },
     "last_market_update": {
       "bias": "bearish",
-      "bos_level": 3594.81441
+      "bos_level": 3585.36361
     },
     "mitigation_blocks": []
   },
   "_api_usage": {
     "date": "2026-12-22",
-    "count": 76
+    "count": 79
   }
 }
