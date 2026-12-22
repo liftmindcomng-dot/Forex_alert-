@@ -37,18 +37,18 @@
       "bos": [
         3593.2447,
         3620.6959,
-        144
+        143
       ],
       "bos_time": "2026-12-22 16:15:00",
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 7.487118638640728,
+      "atr": 7.241406916896352,
       "structure_seq": "Higher Highs, Higher Lows",
       "liquidity_zone": 3594.029555,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-22T17:45:33.920452+00:00"
+      "fetched_at": "2026-12-22T18:00:42.404536+00:00"
     },
     "last_market_update": {
       "bias": "bearish",
@@ -58,6 +58,6 @@
   },
   "_api_usage": {
     "date": "2026-12-22",
-    "count": 101
+    "count": 102
   }
 }
