@@ -34,21 +34,17 @@
     },
     "bias": "bearish",
     "structure_cache": {
-      "bos": [
-        3593.2447,
-        3620.6959,
-        143
-      ],
-      "bos_time": "2026-12-22 16:15:00",
+      "bos": null,
+      "bos_time": null,
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 7.241406916896352,
-      "structure_seq": "Higher Highs, Higher Lows",
-      "liquidity_zone": 3594.029555,
+      "atr": 6.949835893647398,
+      "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
+      "liquidity_zone": 3585.50335,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-22T18:00:42.404536+00:00"
+      "fetched_at": "2026-12-22T18:15:39.244525+00:00"
     },
     "last_market_update": {
       "bias": "bearish",
@@ -58,6 +54,6 @@
   },
   "_api_usage": {
     "date": "2026-12-22",
-    "count": 102
+    "count": 103
   }
 }
