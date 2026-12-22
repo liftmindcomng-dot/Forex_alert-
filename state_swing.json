@@ -19,45 +19,55 @@
       "fetched_at": "2026-12-22T01:10:33.488682+00:00"
     },
     "setup": {
-      "bos_level": 3640.86507,
-      "pullback_zone": 3687.85957,
-      "bos_time": "2026-12-21 08:00:00",
+      "bos_level": 3604.51285,
+      "pullback_zone": 3630.02759,
+      "bos_time": "2026-12-22 01:00:00",
       "confirmed": false,
-      "is_choch": true,
+      "is_choch": false,
       "displacement_hit": true,
       "zones": [
         {
-          "high": 3670.13259,
-          "low": 3652.4684,
+          "high": 3630.02759,
+          "low": 3618.42782,
           "type": "order_block"
         },
         {
-          "high": 3657.70447,
-          "low": 3643.69941,
-          "type": "order_block"
-        },
-        {
-          "high": 3687.85957,
-          "low": 3667.84038,
+          "high": 3630.6817,
+          "low": 3616.76733,
           "type": "order_block"
         }
       ],
-      "liquidity_ok": true,
+      "liquidity_ok": false,
       "sr_ok": true
     },
     "bias": "bearish",
     "structure_cache": {
-      "bos": null,
-      "bos_time": null,
-      "zones": [],
-      "liquidity_ok": true,
+      "bos": [
+        3604.51285,
+        3630.02759,
+        146
+      ],
+      "bos_time": "2026-12-22 01:00:00",
+      "zones": [
+        {
+          "high": 3630.02759,
+          "low": 3618.42782,
+          "type": "order_block"
+        },
+        {
+          "high": 3630.6817,
+          "low": 3616.76733,
+          "type": "order_block"
+        }
+      ],
+      "liquidity_ok": false,
       "sr_ok": true,
-      "displacement_hit": false,
-      "atr": 10.522876228590231,
+      "displacement_hit": true,
+      "atr": 10.705396429714543,
       "structure_seq": "Lower Highs, Lower Lows",
       "liquidity_zone": 3613.7180566666666,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-22T03:40:35.110004+00:00"
+      "fetched_at": "2026-12-22T04:30:47.624205+00:00"
     },
     "order_blocks": [
       {
@@ -85,24 +95,24 @@
         "is_choch": true
       },
       {
-        "top": 3657.70447,
-        "bot": 3643.69941,
-        "type": "order_block",
-        "direction": "bearish",
-        "active": true,
-        "is_choch": true
-      },
-      {
-        "top": 3687.85957,
-        "bot": 3667.84038,
-        "type": "order_block",
-        "direction": "bearish",
-        "active": true,
-        "is_choch": true
-      },
-      {
         "top": 3675.95249,
         "bot": 3657.45965,
+        "type": "order_block",
+        "direction": "bearish",
+        "active": true,
+        "is_choch": false
+      },
+      {
+        "top": 3630.02759,
+        "bot": 3618.42782,
+        "type": "order_block",
+        "direction": "bearish",
+        "active": true,
+        "is_choch": false
+      },
+      {
+        "top": 3630.6817,
+        "bot": 3616.76733,
         "type": "order_block",
         "direction": "bearish",
         "active": true,
@@ -111,7 +121,7 @@
     ],
     "last_market_update": {
       "bias": "bearish",
-      "bos_level": 3640.86507
+      "bos_level": 3604.51285
     },
     "breaker_blocks": [
       {
@@ -176,6 +186,6 @@
   },
   "_api_usage": {
     "date": "2026-12-22",
-    "count": 60
+    "count": 62
   }
 }
