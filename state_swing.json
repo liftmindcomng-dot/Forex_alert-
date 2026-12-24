@@ -15,11 +15,11 @@
   },
   "XAU/USD": {
     "trend_cache": {
-      "bias": null,
-      "fetched_at": "2026-12-24T15:30:34.703991+00:00"
+      "bias": "bullish",
+      "fetched_at": "2026-12-24T19:20:35.515390+00:00"
     },
     "setup": null,
-    "bias": "bearish",
+    "bias": "bullish",
     "structure_cache": {
       "bos": null,
       "bos_time": null,
@@ -27,11 +27,11 @@
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 11.889105076397607,
-      "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
-      "liquidity_zone": 3568.1786650000004,
-      "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-23T23:10:34.492305+00:00"
+      "atr": 10.58985293255139,
+      "structure_seq": "a contracting range (Lower Highs, Higher Lows)",
+      "liquidity_zone": 3662.84958,
+      "bias_at_fetch": "bullish",
+      "fetched_at": "2026-12-24T19:20:35.515390+00:00"
     },
     "order_blocks": [
       {
@@ -137,19 +137,13 @@
         "is_choch": false
       }
     ],
-    "mitigation_blocks": [
-      {
-        "top": 3650.84342,
-        "bot": 3638.87777,
-        "type": "mitigation_block",
-        "direction": "bullish",
-        "active": true,
-        "is_choch": false
-      }
-    ]
+    "mitigation_blocks": [],
+    "pending_choch": {
+      "at": "2026-12-24T19:20:35.515390+00:00"
+    }
   },
   "_api_usage": {
     "date": "2026-12-24",
-    "count": 4
+    "count": 6
   }
 }
