@@ -31,18 +31,18 @@
       "bos": [
         3637.99609,
         3635.0418,
-        143
+        142
       ],
       "bos_time": "2026-12-24 23:00:00",
       "zones": [],
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 1.8031851442609845,
+      "atr": 1.7299962499512314,
       "structure_seq": "Higher Highs, Higher Lows",
       "liquidity_zone": 3638.17214,
       "bias_at_fetch": "bullish",
-      "fetched_at": "2026-12-25T00:35:28.305118+00:00"
+      "fetched_at": "2026-12-25T00:50:32.128491+00:00"
     },
     "last_market_update": {
       "bias": "bullish",
@@ -52,6 +52,6 @@
   },
   "_api_usage": {
     "date": "2026-12-25",
-    "count": 9
+    "count": 11
   }
 }
