@@ -34,11 +34,11 @@
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 0.8592843651934412,
+      "atr": 0.8253318379798971,
       "structure_seq": "a contracting range (Lower Highs, Higher Lows)",
       "liquidity_zone": 3640.052485,
       "bias_at_fetch": "bullish",
-      "fetched_at": "2026-12-25T04:05:31.923392+00:00"
+      "fetched_at": "2026-12-25T04:20:46.153793+00:00"
     },
     "last_market_update": {
       "bias": "bullish",
@@ -48,6 +48,6 @@
   },
   "_api_usage": {
     "date": "2026-12-25",
-    "count": 66
+    "count": 68
   }
 }
