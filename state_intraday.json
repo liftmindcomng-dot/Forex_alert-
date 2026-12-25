@@ -22,9 +22,15 @@
       "bos_level": 3637.99609,
       "pullback_zone": 3635.0418,
       "bos_time": "2026-12-24 23:00:00",
-      "confirmed": false,
+      "confirmed": true,
       "is_choch": false,
-      "displacement_hit": false
+      "displacement_hit": false,
+      "delivery": "chart",
+      "last_entry_bar_time": "2026-12-25 12:55:00",
+      "duration_class": "day",
+      "condition_label": "BOS+RETEST",
+      "confirmed_at": "2026-12-25T13:00:58.058477+00:00",
+      "notified": false
     },
     "bias": "bullish",
     "structure_cache": {
@@ -48,6 +54,6 @@
   },
   "_api_usage": {
     "date": "2026-12-25",
-    "count": 207
+    "count": 208
   }
 }
