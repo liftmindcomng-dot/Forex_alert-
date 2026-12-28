@@ -40,18 +40,18 @@
       "bos": [
         3634.24916,
         3639.88354,
-        135
+        134
       ],
       "bos_time": "2026-12-27 14:00:00",
       "zones": [],
       "liquidity_ok": false,
       "sr_ok": true,
       "displacement_hit": true,
-      "atr": 9.62476207503643,
+      "atr": 10.627199614232211,
       "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
       "liquidity_zone": 3634.490486666667,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-28T05:00:42.814437+00:00"
+      "fetched_at": "2026-12-28T05:55:35.596395+00:00"
     },
     "order_blocks": [
       {
@@ -161,6 +161,6 @@
   },
   "_api_usage": {
     "date": "2026-12-28",
-    "count": 8
+    "count": 9
   }
 }
