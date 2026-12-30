@@ -16,7 +16,7 @@
   "XAU/USD": {
     "trend_cache": {
       "bias": "bearish",
-      "fetched_at": "2026-12-29T20:30:38.256423+00:00"
+      "fetched_at": "2026-12-30T00:25:29.532934+00:00"
     },
     "setup": null,
     "bias": "bearish",
@@ -140,7 +140,7 @@
     "mitigation_blocks": []
   },
   "_api_usage": {
-    "date": "2026-12-29",
-    "count": 15
+    "date": "2026-12-30",
+    "count": 1
   }
 }
