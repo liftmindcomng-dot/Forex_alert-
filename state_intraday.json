@@ -40,11 +40,11 @@
       "liquidity_ok": true,
       "sr_ok": true,
       "displacement_hit": false,
-      "atr": 8.160848971927262,
-      "structure_seq": "Higher Highs, Higher Lows",
-      "liquidity_zone": 3521.2258866666666,
+      "atr": 8.059577185305153,
+      "structure_seq": "an expanding range (Higher Highs, Lower Lows)",
+      "liquidity_zone": 3557.579425,
       "bias_at_fetch": "bearish",
-      "fetched_at": "2026-12-31T06:00:48.162243+00:00"
+      "fetched_at": "2026-12-31T06:15:37.473065+00:00"
     },
     "last_market_update": {
       "bias": "bearish",
@@ -54,6 +54,6 @@
   },
   "_api_usage": {
     "date": "2026-12-31",
-    "count": 29
+    "count": 30
   }
 }
